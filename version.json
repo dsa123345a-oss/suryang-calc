@@ -1,9 +1,9 @@
 {
-  "latest_version": "2026.11.26.6",
+  "latest_version": "2026.11.29.1",
   "min_version": "2026.05.30",
-  "download_url": "https://github.com/dsa123345a-oss/suryang-calc/releases/download/v2026.11.26.6/suryang-calc-2026.11.26.6.exe",
+  "download_url": "https://github.com/dsa123345a-oss/suryang-calc/releases/download/v2026.11.29.1/suryang-calc-2026.11.29.1.exe",
   "notice": "기능 개선 및 안정화",
   "notice_level": "info",
-  "sha256": "e320a79fe2d39b2466b034308ba018972d80872aa0af785b150ff781602a6c23",
-  "size": 42646195
+  "sha256": "da98abeabc26ed70891cd6949ee42c05ae0460c75234869849bd4ef17a0b23a4",
+  "size": 42649840
 }
