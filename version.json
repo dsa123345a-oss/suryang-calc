@@ -1,9 +1,9 @@
 {
-  "latest_version": "2026.12.09.1",
+  "latest_version": "2026.12.09.2",
   "min_version": "2026.05.30",
-  "download_url": "https://github.com/dsa123345a-oss/suryang-calc/releases/download/v2026.12.09.1/suryang-calc-2026.12.09.1.exe",
-  "notice": "소규모 터파기 산출 개선 및 안정화",
+  "download_url": "https://github.com/dsa123345a-oss/suryang-calc/releases/download/v2026.12.09.2/suryang-calc-2026.12.09.2.exe",
+  "notice": "수량산출서 표시 개선",
   "notice_level": "info",
-  "sha256": "8c20a64201f4482778827cf098c293d148d1bcc76753f962534958c7dc14b825",
-  "size": 42654199
+  "sha256": "a5b60116fb2b58558cf10733eb89e9d5c1b9926679100c5ac610056aea034436",
+  "size": 42655311
 }
