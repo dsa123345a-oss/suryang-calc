@@ -1,9 +1,9 @@
 {
-  "latest_version": "2026.12.10.1",
+  "latest_version": "2026.12.10.2",
   "min_version": "2026.05.30",
-  "download_url": "https://github.com/dsa123345a-oss/suryang-calc/releases/download/v2026.12.10.1/suryang-calc-2026.12.10.1.exe",
-  "notice": "프로그램 시작 시 사용자 확인 화면 개선",
+  "download_url": "https://github.com/dsa123345a-oss/suryang-calc/releases/download/v2026.12.10.2/suryang-calc-2026.12.10.2.exe",
+  "notice": "긴급보수 프로그램 아이콘 개선",
   "notice_level": "info",
-  "sha256": "4f1d69403d1f02b21c8f04fc2dfaa79718614dfe40741dcfa62cc2275336775b",
-  "size": 42656702
+  "sha256": "9d4cc7ea5473aa7d2e79a786ae22e7d151a6ab9013ab2d5a5f0847681c658ea6",
+  "size": 43666506
 }
