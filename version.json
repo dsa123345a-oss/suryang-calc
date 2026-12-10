@@ -1,9 +1,11 @@
 {
-  "latest_version": "2026.12.10.3",
+  "latest_version": "2026.12.10.4",
   "min_version": "2026.05.30",
-  "download_url": "https://github.com/dsa123345a-oss/suryang-calc/releases/download/v2026.12.10.3/suryang-calc-2026.12.10.3.exe",
-  "notice": "하늘색 보수 아이콘 및 작업표시줄 아이콘 개선",
+  "download_url": "https://github.com/dsa123345a-oss/suryang-calc/releases/download/v2026.12.10.4/suryang-calc-2026.12.10.4.exe",
+  "notice": "프로그램 보호 및 업데이트 안정성 개선",
   "notice_level": "info",
-  "sha256": "d1764c9a699a6dd0b17fab689b594d8338d6551f2bbcf9ca77c5cb905f6c8290",
-  "size": 43757254
+  "sha256": "dc7b97672d0913dbd4d2940bac91b709d08dfb925c05888314fe4399e564e93c",
+  "size": 45335002,
+  "signing_key": "work-apps-20261210",
+  "signature": "O1hjJe94LAjHQfmtXHv7QeJin8oli9dTTB9j6D4nQS1vQomlxI5SmUoan1ulAm5teo1OIAWxODrVX8yaWxHZBA=="
 }
