@@ -1,9 +1,9 @@
 {
-  "latest_version": "2026.12.09.3",
+  "latest_version": "2026.12.10.1",
   "min_version": "2026.05.30",
-  "download_url": "https://github.com/dsa123345a-oss/suryang-calc/releases/download/v2026.12.09.3/suryang-calc-2026.12.09.3.exe",
-  "notice": "소규모 터파기 출력 및 검사 개선",
+  "download_url": "https://github.com/dsa123345a-oss/suryang-calc/releases/download/v2026.12.10.1/suryang-calc-2026.12.10.1.exe",
+  "notice": "프로그램 시작 시 사용자 확인 화면 개선",
   "notice_level": "info",
-  "sha256": "0600784018f63e51657ed823ae40f4b239ed51f9512ccb592a63b31ad66616f5",
-  "size": 42656753
+  "sha256": "4f1d69403d1f02b21c8f04fc2dfaa79718614dfe40741dcfa62cc2275336775b",
+  "size": 42656702
 }
