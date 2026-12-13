@@ -1,11 +1,11 @@
 {
-  "latest_version": "2026.12.10.4",
+  "latest_version": "2026.12.13.1",
   "min_version": "2026.05.30",
-  "download_url": "https://github.com/dsa123345a-oss/suryang-calc/releases/download/v2026.12.10.4/suryang-calc-2026.12.10.4.exe",
-  "notice": "프로그램 보호 및 업데이트 안정성 개선",
+  "download_url": "https://github.com/dsa123345a-oss/suryang-calc/releases/download/v2026.12.13.1/suryang-calc-2026.12.13.1.exe",
+  "notice": "다음 버전부터 실행 시 자동 업데이트 · 대화 연결 안정화 및 무음 알림 개선",
   "notice_level": "info",
-  "sha256": "dc7b97672d0913dbd4d2940bac91b709d08dfb925c05888314fe4399e564e93c",
-  "size": 45335002,
+  "sha256": "8fe9fcf068e61331c12b8e1410380875a416d60ca253ee22b0f749c2343b6b9e",
+  "size": 46258869,
   "signing_key": "work-apps-20261210",
-  "signature": "O1hjJe94LAjHQfmtXHv7QeJin8oli9dTTB9j6D4nQS1vQomlxI5SmUoan1ulAm5teo1OIAWxODrVX8yaWxHZBA=="
+  "signature": "7BXyKplBSnkWJvh8UxpaahzgFZl8poad5S/gSLW9yel9fceEqAF6hHuKfGrMHfakok1G/cqH0IyX4tnV+jbIDg=="
 }
