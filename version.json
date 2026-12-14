@@ -1,11 +1,11 @@
 {
-  "latest_version": "2026.12.13.1",
+  "latest_version": "2026.12.15.1",
   "min_version": "2026.05.30",
-  "download_url": "https://github.com/dsa123345a-oss/suryang-calc/releases/download/v2026.12.13.1/suryang-calc-2026.12.13.1.exe",
-  "notice": "다음 버전부터 실행 시 자동 업데이트 · 대화 연결 안정화 및 무음 알림 개선",
+  "download_url": "https://github.com/dsa123345a-oss/suryang-calc/releases/download/v2026.12.15.1/suryang-calc-2026.12.15.1.exe",
+  "notice": "설계설명서 쪽 나눔 개선 · 일반시방서 제목과 본문 분리 방지 및 예정공정표 한 페이지 배치",
   "notice_level": "info",
-  "sha256": "8fe9fcf068e61331c12b8e1410380875a416d60ca253ee22b0f749c2343b6b9e",
-  "size": 46258869,
+  "sha256": "b722d2c830610dbd744af6fd215b9daf19540827bd621ba1f906289be7482e6f",
+  "size": 46260130,
   "signing_key": "work-apps-20261210",
-  "signature": "7BXyKplBSnkWJvh8UxpaahzgFZl8poad5S/gSLW9yel9fceEqAF6hHuKfGrMHfakok1G/cqH0IyX4tnV+jbIDg=="
+  "signature": "i6F4caDZB8Nalc9AT3tNUy25tCbDI9fvpz4ot1b/NTal+LR7z0T40BMKZ0UlY/8S5Dabfbg50GPgHYSFeDu2AA=="
 }
