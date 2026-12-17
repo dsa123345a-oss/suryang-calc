@@ -1,11 +1,11 @@
 {
-  "latest_version": "2026.12.15.2",
+  "latest_version": "2026.12.17.2",
   "min_version": "2026.05.30",
-  "download_url": "https://github.com/dsa123345a-oss/suryang-calc/releases/download/v2026.12.15.2/suryang-calc-2026.12.15.2.exe",
-  "notice": "수량산출서 단위별 반올림 적용. 면적은 소수 첫째 자리, 체적·중량·길이는 둘째 자리까지 표시합니다. 개·조·본·개소는 실제 수량을 정수로 입력하고, 금액은 원 미만을 버립니다.",
+  "download_url": "https://github.com/dsa123345a-oss/suryang-calc/releases/download/v2026.12.17.2/suryang-calc-2026.12.17.2.exe",
+  "notice": "한 PC에서 업무 프로그램 5종의 PC 코드를 공유합니다. 승인 및 중지 권한은 프로그램별로 유지됩니다.",
   "notice_level": "info",
-  "sha256": "ab53c8d9ce594472e688af462db3e3551ea1cb5d1cc0eb4b2f41977c9697efe1",
-  "size": 46272067,
+  "sha256": "a4b510413ab7fa623a58fd42200259445c8b3cb698bea1b811849e6840a9c65a",
+  "size": 46315314,
   "signing_key": "work-apps-20261210",
-  "signature": "1d+4eCaKdQ0bRIvzTe9FFrKj5HKs0Vj2IgxqBRQbWOErZOU0H0DFWRlPBAZu/pNYLIv7OQ5GmdzTPnMwYg0EDw=="
+  "signature": "S/eTBSrONE0Vbc0LigzJ+wuJblDGqud7HYflKB8VnhmJp/reLJyFP+wDoh/+sy0Po2/YXvcUqJE/VO1mGKqSDg=="
 }
